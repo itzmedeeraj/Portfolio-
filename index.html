@@ -1,0 +1,288 @@
+<!doctype html><html lang="en">
+<head><meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Dheeraj Challagundla — Graphic designer and visual storyteller.">
+	<title>Dheeraj — Visual Design Portfolio</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	<style>
+:root{--bg:#0b0b0b;--panel:#151515;--red:#f13240;--text:#f4f1ed;--muted:#a7a3a0;--line:#303030;--display:Oswald,'Arial Narrow',sans-serif;--mono:'DM Mono',monospace}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 'DM Sans',Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:5px}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h2{font:600 clamp(38px,6vw,84px)/1 var(--display);text-transform:uppercase;letter-spacing:-.03em}h3{font-size:19px;line-height:1.25}
+  .shell{width:min(1380px,90%);margin:auto}.progress{position:fixed;top:0;left:0;height:3px;background:var(--red);width:0;z-index:100}
+  .nav{position:sticky;top:0;z-index:20;background:#0b0b0bed;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+  .nav-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:700 28px var(--display);letter-spacing:-.05em}
+  .brand span,.accent{color:var(--red)}.nav-links{display:flex;gap:26px;font-size:13px}
+  .nav-links a:hover,.nav-links a.active{color:var(--red)}
+  .status{font:11px var(--mono);color:var(--muted);display:flex;align-items:center;gap:9px}.dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 14px var(--red);animation:pulse 2s infinite}
+  .hero{position:relative;min-height: min(760px,85vh);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding:100px 0 65px;isolation:isolate;overflow:hidden}
+  .hero-bg{position:absolute;top:20px;left:0;font:700 17vw/.9 var(--display);color:#161616;z-index:-1;white-space:nowrap;letter-spacing:-.06em}
+  .eyebrow{font:12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--red);margin-bottom:20px}.hero h1{font:600 clamp(54px,8vw,125px)/.98 var(--display);letter-spacing:-.04em;text-transform:uppercase}
+  .hero p.description{max-width:510px;color:var(--muted);margin:25px 0 30px;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:25px;padding:13px 21px;border:1px solid var(--line);border-radius:3px;transition:background .25s,transform .25s}
+  .btn.primary{background:var(--red);color:#090909;border-color:var(--red);font-weight:700}
+  .btn:hover{transform:translateY(-4px);background:var(--text);color:var(--bg)}
+  .portrait-frame{position:relative;min-height:400px;background:radial-gradient(ellipse at 50% 55%,#55121a,#171013 58%,#101010);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;align-self:stretch}
+  .portrait-frame img{width:100%;height:140%;object-fit:cover;position:absolute;inset:0;object-position:center bottom}
+  .portrait-fallback{font:700 clamp(100px,19vw,250px)/1 var(--display);color:#ed3344;letter-spacing:-.08em;opacity:.75}
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;}
+  .art {  background: #111; padding: 15px; border: 1px solid #333;  border-radius: 8px; transition: 0.4s ease;}
+  .art:hover { transform: translateY(-8px); border-color: #d10d1b;}
+  .art-open { width: 100%;  padding: 0; border: none; background: transparent; overflow: hidden; cursor: pointer;}
+  .art img { width: 100%; height: 400px; object-fit: contain; transition: 0.5s ease;}
+  .art:hover img {  transform: scale(1.04);}
+  .art h3 { color: white; margin: 15px 0 5px;}
+  .art p { color: #999; font-size: 13px;}
+  .frame-label{position:absolute;bottom:16px;left:18px;font:11px var(--mono);color:var(--muted)}
+  .hero-copy{animation:enter .8s both}.portrait-frame{animation:enter 1s .12s both}.ticker{overflow:hidden;border-block:1px solid var(--line);padding:17px 0}
+  .ticker-track{display:flex;width:max-content;animation:marquee 26s linear infinite;font:13px var(--mono);letter-spacing:.1em;color:var(--muted)}.ticker-track span{padding-right:35px}
+  .ticker-track b{color:var(--red)}.section{padding:100px 0;border-bottom:1px solid var(--line)}
+  .red-label { color:var(--red); font:10px var(--mono); text-transform:uppercase; margin-bottom:12px; }
+  .heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px}
+  .heading>p{max-width:350px;color:var(--muted)}.projects,
+  .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .project,.art{min-width:0}.project-visual,.art-open{position:relative;display:block;width:100%;border:1px solid var(--line);background:var(--panel);overflow:hidden;padding:0}
+  .project-visual{aspect-ratio:1.35;display:grid;place-items:center}
+  .project-visual img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;background:var(--panel);transition:transform .5s}
+  .project-visual .fallback{font:500 28px var(--display);color:var(--muted);text-align:center;padding:12px}
+  .project:hover img,.art-open:hover img{transform:scale(1.035)}
+  .meta{display:flex;gap:12px;align-items:start;padding:17px 0 24px}
+  .meta p{font-size:13px;color:var(--muted);margin-top:5px}
+  .num{font:18px var(--display);color:var(--red)}
+  .tag{margin-left:auto;font:10px var(--mono);color:var(--muted);text-align:right}
+  .art-open{aspect-ratio:4/5;display:grid;place-items:center;background:#171717}
+  .art-open img{width:100%;height:100%;object-fit:contain;transition:transform .5s}
+  .open-icon{position:absolute;right:12px;bottom:12px;background:#080808d9;border:1px solid #777;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:21px;transition:background .2s}.art-open:hover .open-icon{background:var(--red)}
+  .filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:28px}
+  .filters button{background:transparent;border:1px solid var(--line);border-radius:30px;padding:8px 17px;font-size:13px}
+  .filters button[aria-pressed=true],.filters button:hover{background:var(--text);color:var(--bg)}[hidden]{display:none!important}
+  .timeline{border-top:1px solid var(--line)}
+  .job{display:grid;grid-template-columns:1fr 1.3fr 1.5fr;gap:30px;padding:30px 0;border-bottom:1px solid var(--line)}
+  .job time,.job .kind{font:12px var(--mono);color:var(--red)}
+  .job p,.muted{color:var(--muted)}
+  .job h3{font-size:24px;margin-bottom:8px}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+  .info{border-top:1px solid var(--line);padding:20px 0}.info h3{margin-bottom:10px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .skills span{border:1px solid var(--line);padding:8px 12px;font:12px var(--mono);transition:.25s}
+  .skills span:hover{border-color:var(--red);color:var(--red);transform:translateY(-3px)}
+  .process{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px}
+  .process div{background:var(--panel);padding:22px 15px;border-top:2px solid var(--red)}
+  .process p{font-size:13px;color:var(--muted);margin-top:10px}
+  .contact{display:grid;grid-template-columns:1.4fr 1fr;gap:45px;align-items:center}
+  .contact h2{font-size:clamp(50px,9vw,120px)}
+  .contact-links a,.contact-links p{display:block;border-bottom:1px solid var(--line);padding:13px 0;overflow-wrap:anywhere}
+  .contact-links a:hover{color:var(--red)}footer{display:flex;justify-content:space-between;gap:15px;padding:25px 0;font:11px var(--mono);color:var(--muted)}dialog{background:#101010;color:var(--text);border:1px solid var(--line);padding:20px;width:min(94vw,1000px);max-height:95vh;overflow:auto}dialog::backdrop{background:#000d;backdrop-filter:blur(8px)}
+  .dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+  .dialog-head button,.dialog-controls button{background:#222;border:1px solid #555;padding:8px 16px}
+  .dialog-image{max-height:74vh;max-width:100%;margin:auto;object-fit:contain}
+  .dialog-controls{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+  .js .reveal{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js .reveal.visible{opacity:1;transform:none}@keyframes enter{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}@keyframes marquee{to{transform:translateX(-50%)}}@keyframes pulse{50%{opacity:.45}}@media(max-width:900px){.hero{grid-template-columns:1fr 1fr;min-height:0}
+  .projects,.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.process{grid-template-columns:repeat(3,1fr)}
+  .status{display:none}.job{grid-template-columns:1fr 1fr}
+  .job>p{grid-column:2}}@media(max-width:620px){.shell{width:90%}
+  .nav-inner{flex-wrap:wrap;gap:4px;padding:10px 0}
+  .nav-links{width:100%;justify-content:space-between;gap:8px;font-size:12px}
+  .hero{grid-template-columns:1fr;padding:65px 0 35px;gap:25px}.hero-bg{font-size:23vw}
+  .portrait-frame{min-height:340px}.section{padding:60px 0}.heading{display:block}
+  .social-links{ display:flex; gap:25px; margin-top:20px; align-items:center; }
+  .social-links a{ width:60px; height:60px; border:2px solid #7a2b2b; border-radius:50%; display:flex; align-items:center; justify-content:right; color:#fff; font-size:22px; text-decoration:none; transition:.3s; }
+  .social-links a:hover{ background:#c62828; border-color:#c62828; transform:translateY(-5px); }
+  .heading>p{margin-top:15px}.projects,.gallery,.about-grid,.contact{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:12px}.job>p{grid-column:auto}.process{grid-template-columns:repeat(2,1fr)}
+  .tag{max-width:95px}footer{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .reveal{opacity:1;transform:none}}
+
+  @media (max-width: 768px) {
+    .gallery { grid-template-columns: repeat(2, 1fr) }
+}
+
+@media (max-width: 480px) {
+    .gallery { grid-template-columns: 1fr; }
+}
+
+
+/* Floating creative tools */
+.hero-copy{position:relative;z-index:2}.portrait-frame{z-index:1}.tool-cloud{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:hidden}.tool-float{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);display:grid;place-items:center;border:1px solid #ffffff25;border-radius:23%;background:#17171bd9;box-shadow:0 8px 28px #0007;opacity:var(--o,.65);filter:blur(var(--b,.5px));animation:tool-drift 7s ease-in-out infinite;animation-delay:var(--d);rotate:var(--r);font:700 calc(var(--s)*.43) 'DM Sans',sans-serif;color:var(--c)}.tool-float svg{width:65%;height:65%}.tool-float i{font-size:calc(var(--s)*.54)}@keyframes tool-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+/* Before / after cards */
+.art.compare{grid-column:span 1}.compare .art-open{aspect-ratio:4/5;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:8px;align-items:center}.compare figure{margin:0;min-width:0;display:grid;gap:9px}.compare figure img{width:100%;height:auto;aspect-ratio:2/3;object-fit:contain}.compare figcaption{font:10px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.viewer-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:center}.viewer-pair figure{margin:0;text-align:center}.viewer-pair img{width:100%;max-height:72vh;object-fit:contain}.viewer-pair figcaption{font:12px var(--mono);color:var(--muted);padding:10px}.contact-links .social-links{display:flex;gap:12px;margin-top:20px;align-items:center}.contact-links .social-links a{width:52px;height:52px;padding:0;display:grid;place-items:center;border:1px solid #783039;border-radius:50%;font-size:23px;color:var(--text);transition:.3s}.contact-links .social-links a:hover{background:var(--red);border-color:var(--red);color:#090909;transform:translateY(-4px)}
+@media(max-width:620px){.tool-float{width:calc(var(--s)*.75);height:calc(var(--s)*.75);font-size:calc(var(--s)*.34)}.tool-cloud{top:48%;}.viewer-pair{gap:7px}.compare .art-open{aspect-ratio: 1.2}.compare figure img{aspect-ratio: 3/4}}
+
+.workflow{position:relative;margin-top:55px;padding:clamp(22px,4vw,48px);border:1px solid #713039;border-radius:12px;background:radial-gradient(ellipse at 95% 0%,#39151b 0%,#181214 42%,#111 80%);box-shadow:0 0 35px #f1324010;overflow:hidden}
+.workflow-heading .eyebrow{margin-bottom:12px}.workflow-heading h2{font-size:clamp(34px,5vw,64px)}.workflow-heading .muted{margin-top:12px}.workflow .process{margin-top:30px;gap:14px}.workflow .process>div{position:relative;background:#191719;border:1px solid #493036;border-top:2px solid var(--red);border-radius:6px;padding:22px 15px;transition:transform .3s,border-color .3s,box-shadow .3s}.workflow .process>div:hover{transform:translateY(-5px);border-color:var(--red);box-shadow:0 8px 24px #f1324020}.workflow .process .num{display:inline-flex;align-items:center;justify-content:center;min-width:64px;height:64px;padding:0 16px;margin-bottom:14px;border-radius:18px;background:linear-gradient(135deg,#f13240,#7d0f1d);color:#fff;font-size:30px;font-weight:700;line-height:1;border:1px solid #ff7b86;box-shadow:0 0 0 4px rgba(241,50,64,.08),0 10px 24px rgba(241,50,64,.22)}.workflow .process>div:hover .num{transform:scale(1.06);box-shadow:0 0 0 6px rgba(241,50,64,.10),0 14px 28px rgba(241,50,64,.28)}.workflow .process h3{font-size:18px}.workflow .process>div:not(:last-child)::after{content:'→';position:absolute;right:-13px;top:24px;color:var(--red);z-index:2;font-size:16px}@media(max-width:900px){.workflow .process>div::after{display:none}}@media(max-width:480px){.workflow .process{grid-template-columns:1fr}.workflow .process .num{min-width:58px;height:58px;font-size:26px;border-radius:16px}}
+</style></head>
+<body><div class="progress" aria-hidden="true"></div>
+	<header class="nav"><div class="shell nav-inner">
+		<a class="brand" href="#home">DC<span>✦</span></a>
+		<nav class="nav-links" aria-label="Main navigation">
+	<a href="#work">Work</a><a href="#gallery">Gallery</a><a href="#experience">Experience</a>
+		<a href="#about">About</a><a href="#contact">Contact </a></nav><div class="status"><span class="dot"></span> OPEN FOR PROJECTS</div></div></header>
+		<main class="shell"><section class="hero" id="home"><div class="hero-bg" aria-hidden="true">PORTFOLIO</div>
+			<div class="hero-copy"><p class="eyebrow">Independent creative · Hyderabad, India</p>
+			<h1>Dheeraj<br>Challagundla<span class="accent">.</span></h1>
+			<p class="description">Graphic designer & visual storyteller. I turn ideas into purposeful identities, compelling visuals and engaging digital experiences.</p><div class="hero-actions">
+			<a class="btn primary" href="#work">Explore my work </a>
+	      <a class="btn" href="#contact">Let's talk </a></div></div>
+	      <div class="portrait-frame">
+	      <div class="portrait-fallback" aria-hidden="true">DC.</div>
+	      <img src="images/dheerajpic.png" alt="Dheeraj portrait" onerror="this.hidden=true" onload="this.previousElementSibling.hidden=true">
+	      <span class="frame-label">GRAPHIC DESIGN / VISUAL COMMUNICATION</span></div><div class="tool-cloud" aria-hidden="true"><span class="tool-float" title="Photoshop" style="--x:51%;--y:13%;--s:58px;--r:-12deg;--b:0.6px;--d:-1s;--c:#31a8ff">Ps</span><span class="tool-float" title="Illustrator" style="--x:89%;--y:9%;--s:52px;--r:14deg;--b:0.8px;--d:-3s;--c:#ff9a00">Ai</span><span class="tool-float" title="After Effects" style="--x:94%;--y:45%;--s:47px;--r:12deg;--b:1.1px;--d:-4s;--c:#9999ff">Ae</span><span class="tool-float" title="Premiere Pro" style="--x:53%;--y:76%;--s:48px;--r:-10deg;--b:0.7px;--d:-2s;--c:#b2a3ff">Pr</span><span class="tool-float" title="Figma" style="--x:63%;--y:6%;--s:43px;--r:-8deg;--b:0.5px;--d:-5s;--c:#a78bfa"><i class="fa-brands fa-figma"></i></span><span class="tool-float" title="Canva" style="--x:90%;--y:77%;--s:46px;--r:12deg;--b:1px;--d:-6s;--c:#42d9d5">C</span><span class="tool-float" title="ChatGPT" style="--x:79%;--y:19%;--s:43px;--r:10deg;--b:0.6px;--d:-2s;--c:#75d7b0">✳</span><span class="tool-float" title="Gemini" style="--x:49%;--y:48%;--s:40px;--r:-14deg;--b:1.3px;--d:-4s;--c:#87a9ff">✦</span><span class="tool-float" title="Claude" style="--x:76%;--y:85%;--s:41px;--r:-9deg;--b:0.6px;--d:-1s;--c:#e4a183">✺</span></div></section>
+	      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>BRAND IDENTITY <b>✦</b> POSTER DESIGN <b>✦</b> UI/UX <b>✦</b> VISUAL STORYTELLING <b>✦</b> CREATIVE DIRECTION <b>✦</b></span><span>BRAND IDENTITY <b>✦</b> POSTER DESIGN <b>✦</b> UI/UX <b>✦</b> VISUAL STORYTELLING <b>✦</b> CREATIVE DIRECTION <b>✦</b></span></div></div>
+<section class="section" id="work">
+	<div class="heading reveal">
+		<div>
+	<p class="eyebrow">01 / Selected projects</p>
+	<h2>Design with <span class="accent">intent.</span></h2></div>
+	<p>Brand identity, apparel and digital product concepts.</p></div>
+	<div class="projects">
+	<a class="project reveal" href="images/pdf/Branding1.pdf" target="_blank" rel="noopener">
+	<div class="project-visual"><span class="fallback">D'anra Care</span>
+	<img src="images/project-1.jpeg" alt="D'anra Care Skincare brand identity" loading="lazy" onerror="this.hidden=true"></div>
+	<div class="meta"><span class="num">01</span>
+	<div><h3>D'anra Care</h3>
+	
+	<p>Skincare brand identity</p></div><span class=tag>CASE STUDY </span></div></a>
+	<a class="project reveal" href="images/pdf/Dripwise-brandidentity.pdf" target="_blank" >
+	<div class="project-visual"><span class="fallback">Dripwise</span>
+		<img src="images/project-2.jpeg" alt="Dripwise Clothing brand" loading="lazy" onerror="this.hidden=true"></div>
+		<div class="meta"><span class="num">02</span>
+		<div><h3>Dripwise</h3>
+		<p>Clothing brand</p>
+	</div>
+</div>
+</a>
+	<a class="project reveal" href="images/pdf/dripwise-portfolio.pdf" target="_blank" rel="noopener">
+	<div class="project-visual"><span class="fallback">Dripwise</span>
+		<img src="images/dwproject.png" alt="Dripwise Mobile app design" loading="lazy" onerror="this.hidden=true"></div>
+	<div class="meta"><span class="num">03</span><div><h3>Dripwise</h3>
+	<p>Mobile app design</p></div>
+	<span class=tag>CASE STUDY </span></div></a></div></section>
+	<section class="section" id="gallery">
+
+    <div class="heading reveal">
+        <h2>Poster <span class="accent">Gallery.</span></h2>
+    </div>
+
+    <div class="filters">
+        <button data-filter="All" aria-pressed="true">All</button>
+        <button data-filter="Manual posters">Manual Posters</button>
+        <button data-filter="Print & promotion">Print Media</button>
+        <button data-filter="Social media">Social Media</button>
+        <button data-filter="Cinema">Movie Posters</button>
+    </div>
+
+    <div class="gallery">
+
+        <!-- Poster 1 -->
+        <article class="art compare reveal" data-category="Manual posters">
+ <button class="art-open" type="button" aria-label="View Michael Jackson before and after">
+ <figure><img src="images/posterdesign-1.jpeg" alt="Michael Jackson original poster"><figcaption>Before · Original</figcaption></figure>
+ <figure><img src="images/frame 1.jpg" alt="Michael Jackson framed poster"><figcaption>After · Framed</figcaption></figure>
+ </button><h3>Michael Jackson</h3><p>Manual Poster Design</p></article>
+
+        <!-- Poster 2 -->
+        <article class="art compare reveal" data-category="Manual posters">
+ <button class="art-open" type="button" aria-label="View Gundamma Katha before and after">
+ <figure><img src="images/posterdesign-2.jpeg" alt="Gundamma Katha original poster"><figcaption>Before · Original</figcaption></figure>
+ <figure><img src="images/frame 2.jpg" alt="Gundamma Katha framed poster"><figcaption>After · Framed</figcaption></figure>
+ </button><h3>Gundamma Katha</h3><p>Manual Poster Design</p></article>
+
+        <!-- Poster 3 -->
+        <article class="art reveal" data-category="Print & promotion">
+            <button class="art-open">
+                <img src="images/printmedia-1.jpeg" alt="Webinar Poster">
+            </button>
+            <h3>Webinar Poster</h3>
+            <p>Print Media Design</p>
+        </article>
+
+        <!-- Poster 4 -->
+        <article class="art reveal" data-category="Print & promotion">
+            <button class="art-open">
+                <img src="images/printmedia-2.jpeg" alt="Birthday Poster">
+            </button>
+            <h3>Birthday Poster</h3>
+            <p>Promotional Design</p>
+        </article>
+
+        <!-- Poster 5 -->
+        <article class="art reveal" data-category="Social media">
+            <button class="art-open">
+                <img src="images/socialmediaposter.jpeg" alt="IPL Poster">
+            </button>
+            <h3>IPL Match Day</h3>
+            <p>Social Media Design</p>
+        </article>
+
+        <!-- Poster 6 -->
+        <article class="art reveal" data-category="Cinema">
+            <button class="art-open">
+                <img src="images/movieposter.jpeg" alt="Dhurandhar">
+            </button>
+            <h3>Dhurandhar</h3>
+            <p>Movie Poster Design</p>
+        </article>
+
+    </div>
+</section>
+<section class="section" id="experience">
+<div class="heading reveal"><div>
+	<p class="eyebrow">03 / Experience</p>
+	<h2>Learning by <span class="accent">creating.</span></h2></div>
+	<p>Academic, independent and creative project experience.</p></div>
+	<div class="timeline"><article class="job reveal"><div><time>2024 — 2027</time><br><span class="kind">EDUCATION</span></div>
+	<div>
+	<h3>Graphic Design Student</h3>
+	<p>Hamstech College of Creative Education</p></div>
+	<p>Developing visual communication skills through typography, poster design, branding and digital design assignments.</p></article>
+ <article class="job reveal"><div><span class="kind">INDEPENDENT PROJECTS</span></div>
+ 	<div><h3>Brand Identity & Digital Design</h3>
+ 		<p>D'anra Care / Dripwise</p></div>
+ 	<p>Exploring brand identities, visual systems, apparel concepts and mobile interface design.</p></article>
+ 		<article class="job reveal"><div><span class="kind">CREATIVE PRACTICE</span></div>
+ 	<div>
+ 	<h3>Poster & Campaign Design</h3>
+ 	<p>Selected portfolio work</p></div><p>Creating manual illustrations, promotional layouts, sports graphics and cinematic poster concepts.</p></article>
+ 		</div>
+ 	</section>
+<section class="section" 
+id="about"><div class="heading reveal"><div>
+	<p class="eyebrow">04 / About & capabilities</p><h2>Beyond the <span class="accent">visual.</span></h2></div></div>
+	<div class="about-grid"><div class="reveal"><div class="info">
+		<div class="red-label"><h3>Education</h3></div>
+		<p>BA in Graphic Design · 2024–2027</p>
+		<p class="muted">Hamstech College of Creative Education</p>
+		<p style="margin-top:12px">UI/UX Design Certification · 2023</p>
+		<p class="muted">Google Career Certificates</p></div><div class="info">
+			<div class="red-label"><h3>Tools & skills</h3></div><div class="skills"><span>Photoshop</span><span>Illustrator</span>
+			<span>Figma</span><span>After Effects</span><span>Canva</span><span>Webflow</span><span>HTML / CSS</span><span>UI/UX Design</span>
+			<span>Web Design</span></div></div></div>
+			<div class="reveal"><div class="info">
+			<div class="red-label"><h3>Achievements</h3></div>
+			<p>Best Typographic Design</p>
+			<p>Best T-Shirt & Bag Design</p>
+			<p>Best Manual Poster Design</p>
+			<p class="muted">Creator’s Collect 2025</p>
+			<p style="margin-top:12px">Adobe NEXT Live · Mumbai, 2026</p></div>
+			<div class="info">
+			<div class="red-label"><h3>Certificates</h3></div>
+				<p>Graphic Design — TestDome</p>
+				<p>Graphico Design & Visual Arts Exhibit — Participation</p></div></div></div>
+			<div class="workflow reveal" id="workflow"><div class="workflow-heading"><p class="eyebrow">05 / Creative process</p><h2>My <span class="accent">workflow.</span></h2><p class="muted">From the first idea to the final delivery.</p></div><div class="process"><div><span class="num">01</span><h3>Discover</h3><p>Understand the brief.</p></div><div><span class="num">02</span><h3>Ideate</h3><p>Explore concepts.</p></div><div><span class="num">03</span><h3>Design</h3><p>Craft the visual system.</p></div><div><span class="num">04</span><h3>Develop</h3><p>Build and refine.</p></div><div><span class="num">05</span><h3>Deliver</h3><p>Prepare final assets.</p></div></div></div></section>
+<section class="section contact" id="contact">
+	<div class="reveal"><p class="eyebrow">06 / Get in touch</p><h2>Let's make<br>
+	<span class="accent">it happen.</span></h2><p class="muted" style="margin:20px 0">Open to creative projects and collaborations.</p>
+	<a class="btn primary" href="mailto:dheerajchallagundla@gmail.com">Start a conversation </a></div>
+	<div class="contact-links reveal">
+		<a href="mailto:dheerajchallagundla@gmail.com">dheerajchallagundla@gmail.com </a>
+		<a href="tel:+918106060913">+91 8106060913 </a>
+        <p>Hyderabad, Telangana, India</p>
+		<div class="social-links">
+        <a aria-label="Instagram" href="https://www.instagram.com/madebydheeru?hvrq=MWN6aTI2dGc1bHJqMg==" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i><span hidden>Instagram</span></a>
+        <a aria-label="LinkedIn" href="https://www.linkedin.com/in/dheeraj-challagundla-4b410329b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span hidden>LinkedIn</span></a>
+       </div></div>
+		</section>
+		<footer><span>© <span id="year">2026</span> Dheeraj Challagundla</span>
+		<a href="#home">BACK TO TOP ↑</a></footer></main>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="dialog-head"><h3 id="viewer-title"></h3><button id="close" aria-label="Close artwork">✕</button></div><img class="dialog-image" id="viewer-image" alt=""><div class="viewer-pair" id="viewer-pair" hidden></div><div class="dialog-controls"><button id="prev">← Previous</button><span id="count"></span><button id="next">Next →</button></div></dialog><script>
+document.documentElement.classList.add('js');document.querySelector('#year').textContent=new Date().getFullYear();const reveals=document.querySelectorAll('.reveal');if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.08});reveals.forEach(e=>io.observe(e))}else reveals.forEach(e=>e.classList.add('visible'));const progress=document.querySelector('.progress');const navs=[...document.querySelectorAll('.nav-links a')];function scrollUpdate(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';let active='';navs.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<150)active=a.hash});navs.forEach(a=>a.classList.toggle('active',a.hash===active))}addEventListener('scroll',scrollUpdate,{passive:true});addEventListener('resize',scrollUpdate);scrollUpdate();const arts=[...document.querySelectorAll('.art')],filters=[...document.querySelectorAll('.filters button')];filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));arts.forEach(a=>{a.hidden=b.dataset.filter!=='All'&&a.dataset.category!==b.dataset.filter;if(!a.hidden)a.classList.add('visible')});scrollUpdate()}));const dialog=document.querySelector('#viewer');let current=0,shown=[];function render(){const a=shown[current],img=a.querySelector('img');const single=document.querySelector('#viewer-image'), pair=document.querySelector('#viewer-pair');const comparison=a.classList.contains('compare');single.hidden=comparison;pair.hidden=!comparison;pair.replaceChildren();if(comparison){a.querySelectorAll('figure').forEach(f=>pair.append(f.cloneNode(true)))}else{single.src=img.src;single.alt=img.alt;}document.querySelector('#viewer-title').textContent=a.querySelector('h3').textContent;document.querySelector('#count').textContent=`${current+1} / ${shown.length}`;}arts.forEach(a=>a.querySelector('button').addEventListener('click',()=>{shown=arts.filter(x=>!x.hidden);current=shown.indexOf(a);render();dialog.showModal();document.body.style.overflow='hidden'}));function move(n){current=(current+n+shown.length)%shown.length;render()}document.querySelector('#prev').onclick=()=>move(-1);document.querySelector('#next').onclick=()=>move(1);document.querySelector('#close').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)});dialog.addEventListener('close',()=>document.body.style.overflow='');dialog.addEventListener('keydown',()=>{if(dialog.open)document.body.style.overflow='hidden'});
+</script></body></html>
